@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#101010"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/btnKepek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📸 Képek megtekintése"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2196F3"
+        android:padding="16dp"
+        android:layout_margin="8dp" />
+
+    <Button
+        android:id="@+id/btnLaserStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔴 Lézer állapot"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4CAF50"
+        android:padding="16dp"
+        android:layout_margin="8dp" />
+
+</LinearLayout>
